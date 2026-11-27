@@ -1,0 +1,1 @@
+{ "name": "sched", "version": "1.0.0", "description": "Cron expression parser and job scheduler with plain-language descriptions and a schedule preview page.", "type": "module", "scripts": { "test": "node --test", "start": "python3 -m http.server 8730" }, "license": "MIT" }

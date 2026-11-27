@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sched</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Nunito+Sans:wght@400;600&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><div class="brand"><i></i>Sched</div><div class="r"><select id="ex"></select><button id="theme" aria-label="Toggle theme">◐</button></div></header>
+<main>
+<section class="hero card"><label>Cron expression</label><input id="expr" spellcheck="false" autocomplete="off"><div class="fl"><span>minute</span><span>hour</span><span>day</span><span>month</span><span>weekday</span></div>
+<p id="plain" class="plain"></p><p id="err" class="err"></p></section>
+<section class="card"><label>Next 8 runs</label><ol id="runs"></ol></section>
+<section class="card"><label>Week at a glance</label><div id="grid" class="grid"></div></section>
+</main><script type="module" src="app.js"></script></body></html>
